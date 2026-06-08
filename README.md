@@ -14,6 +14,18 @@
 </p>
 
 <p align="center">
+  <img alt="Platform" src="https://img.shields.io/badge/Platform-Windows%2010%2F11-0F766E?style=flat-square">
+  <img alt="Workflow" src="https://img.shields.io/badge/Workflow-Local--first%20Markdown-1D4ED8?style=flat-square">
+  <img alt="Trial" src="https://img.shields.io/badge/Trial-15%20days-F59E0B?style=flat-square">
+  <img alt="License" src="https://img.shields.io/badge/License-Commercial-7C3AED?style=flat-square">
+</p>
+
+<p align="center">
+  <strong>Read in English</strong> |
+  <a href="README.vi.md"><strong>Đọc bằng tiếng Việt</strong></a>
+</p>
+
+<p align="center">
   <a href="https://memorypalace.alphatech.ai.vn/"><strong>Landing Page</strong></a>
   |
   <a href="README.vi.md"><strong>Tiếng Việt</strong></a>
@@ -23,7 +35,7 @@
   <a href="docs/FAQ.md"><strong>FAQ</strong></a>
 </p>
 
-## Why people get an "aha" moment with it
+## The Big Shift
 
 Most AI tools still begin with the same ritual:
 
@@ -40,25 +52,35 @@ You drop in documents, web pages, videos, repositories, and scans. The app compi
 The "wow" is not just that AI answers you.  
 The "wow" is that your source material becomes a reusable workspace instead of a one-off conversation.
 
-## What it feels like
+> From one-off prompting to a repeatable knowledge engine.
 
-1. Collect messy source material.
-2. Compile it into linked knowledge.
-3. Reuse that knowledge for reports, slides, charts, canvases, and Q&A.
+## Why It Feels Different
+
+1. **Collect** messy source material.
+2. **Compile** it into linked knowledge.
+3. **Reuse** that knowledge for reports, slides, charts, canvases, and Q&A.
 
 This repository is a public product-information and support hub for the commercial Windows desktop app by AlphaTech. It does not contain the application source code.
 
-## At a glance
+## What You Get
 
-- Local-first knowledge workspace on Windows
-- Plain Markdown outputs you can keep and reuse
-- Obsidian-friendly workflow
-- OCR for PDFs, images, and scanned documents
-- YouTube ingest with robust caption retrieval
-- Optional speech-to-text fallback for videos without usable captions
-- AI Skills for reports, slide decks, PPTX, charts, Canvas boards, research, review, and query workflows
+- `📥` Ingest PDFs, DOCX, TXT/Markdown, websites, YouTube, GitHub repositories, and scanned documents
+- `🧠` Compile raw material into structured Markdown notes with concepts, topics, summaries, and links
+- `💬` Ask questions against your compiled knowledge instead of rebuilding context every time
+- `🪄` Generate reports, slide decks, PPTX, charts, and Canvas boards from the same knowledge base
+- `📂` Keep outputs as portable files you can still use outside the app
 
-## Visual tour
+## At A Glance
+
+- `🏠` Local-first knowledge workspace on Windows
+- `📝` Plain Markdown outputs you can keep and reuse
+- `🔗` Obsidian-friendly workflow
+- `🔍` OCR for PDFs, images, and scanned documents
+- `🎬` YouTube ingest with robust caption retrieval
+- `🗣️` Optional speech-to-text fallback for videos without usable captions
+- `🧩` AI Skills for reports, slide decks, PPTX, charts, Canvas boards, research, review, and query workflows
+
+## Visual Tour
 
 <p align="center">
   <img src="assets/screenshots/02-chat.png" alt="Chat workspace" width="32%">
@@ -72,7 +94,14 @@ This repository is a public product-information and support hub for the commerci
   <img src="assets/screenshots/09-canvas.png" alt="Canvas output" width="32%">
 </p>
 
-## What Memory Palace does
+## Who It Is For
+
+- `🎓` Students and researchers who accumulate messy source material
+- `🧑‍💼` Analysts, consultants, and knowledge workers who need repeatable output
+- `✍️` Writers and creators who want durable context, not disposable chat threads
+- `📚` Obsidian users who want a stronger ingest-and-structure layer
+
+## What Memory Palace Does
 
 - Ingests PDFs, DOCX, TXT/Markdown, web pages, YouTube videos, GitHub repositories, and scanned documents
 - Compiles raw material into structured Markdown notes with links, summaries, concepts, and topics
@@ -80,7 +109,7 @@ This repository is a public product-information and support hub for the commerci
 - Generates outputs from the curated wiki: reports, slide decks, PPTX, charts, and Canvas boards
 - Saves outputs as files you can open outside the app: Markdown, HTML, PPTX, `.canvas`, and images
 
-## Why it exists
+## Why It Exists
 
 Memory Palace is not trying to replace ChatGPT, Claude, Obsidian, or Notion.
 
@@ -90,7 +119,14 @@ It exists for a narrower and more practical problem:
 
 If that sounds familiar, this product will feel immediately different from a general chat app.
 
-## Product boundaries
+## Why People Remember It
+
+- `✨` It makes AI feel less disposable
+- `🧭` It turns source chaos into a repeatable workflow
+- `🏗️` It gives you structure before generation, not after
+- `💡` It creates an "I can build on this later" feeling instead of "I need to redo this tomorrow"
+
+## Product Boundaries
 
 ### Shipped now
 
@@ -110,7 +146,7 @@ If that sounds familiar, this product will feel immediately different from a gen
 - Some network activity is expected for source fetching, license/update checks, and provider API calls
 - macOS is not public-ready yet
 
-## Privacy model
+## Privacy Model
 
 Memory Palace is local-first:
 
@@ -126,7 +162,7 @@ What may leave your machine:
 
 See [docs/PRIVACY.md](docs/PRIVACY.md) for the short public privacy summary.
 
-## Obsidian relationship
+## Obsidian Relationship
 
 Memory Palace works well with Obsidian, but it does not try to replace it.
 
@@ -147,19 +183,20 @@ Landing page:
 
 - https://memorypalace.alphatech.ai.vn/
 
+## Start Here
+
+- `🌐` Landing page: https://memorypalace.alphatech.ai.vn/
+- `🛟` Support guide: [SUPPORT.md](SUPPORT.md)
+- `❓` FAQ: [docs/FAQ.md](docs/FAQ.md)
+- `🗺️` Roadmap: [docs/ROADMAP.md](docs/ROADMAP.md)
+
 ## Support
 
 - Email: `alphatech.digitolead@gmail.com`
 - Zalo: `https://zalo.me/0908695494`
 - Telegram: `https://t.me/84908695494`
 
-Start here:
-
-- [SUPPORT.md](SUPPORT.md)
-- [docs/FAQ.md](docs/FAQ.md)
-- [docs/ROADMAP.md](docs/ROADMAP.md)
-
-## Closed-source notice
+## Closed-Source Notice
 
 Memory Palace is a commercial closed-source desktop product by AlphaTech.
 
@@ -178,7 +215,7 @@ It does not include:
 - license secrets
 - customer data
 
-## Repository scope
+## Repository Scope
 
 This repo should stay limited to public-facing material:
 
