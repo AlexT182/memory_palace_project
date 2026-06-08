@@ -28,8 +28,6 @@
 <p align="center">
   <a href="https://memorypalace.alphatech.ai.vn/"><strong>Landing Page</strong></a>
   |
-  <a href="README.vi.md"><strong>Tiếng Việt</strong></a>
-  |
   <a href="SUPPORT.md"><strong>Support</strong></a>
   |
   <a href="docs/FAQ.md"><strong>FAQ</strong></a>
@@ -39,11 +37,11 @@
 
 Most AI tools still begin with the same ritual:
 
-- open a chat box,
-- paste messy source material,
-- get a decent answer once,
-- lose the structure,
-- repeat the work next week.
+- Open a chat box,
+- Paste messy source material,
+- Get a decent answer once,
+- Lose the structure,
+- Repeat the work next week.
 
 Memory Palace changes that loop.
 
@@ -183,6 +181,12 @@ Landing page:
 
 - https://memorypalace.alphatech.ai.vn/
 
+## 3-Step Getting Started
+
+1. **Collect** your source material: documents, links, videos, repositories, or scans.
+2. **Compile** it into a structured local Markdown knowledge base.
+3. **Generate** reports, slides, charts, canvases, or answers from that reusable knowledge.
+
 ## Start Here
 
 - `🌐` Landing page: https://memorypalace.alphatech.ai.vn/
@@ -195,6 +199,19 @@ Landing page:
 - Email: `alphatech.digitolead@gmail.com`
 - Zalo: `https://zalo.me/0908695494`
 - Telegram: `https://t.me/84908695494`
+
+## Start Your Trial
+
+<p align="center">
+  <strong>Ready to turn scattered files into a reusable knowledge engine?</strong><br>
+  Start with the 15-day full-feature trial, or contact AlphaTech directly for purchase and support.
+</p>
+
+<p align="center">
+  <a href="https://memorypalace.alphatech.ai.vn/"><strong>Open Landing Page</strong></a>
+  |
+  <a href="SUPPORT.md"><strong>Contact Support</strong></a>
+</p>
 
 ## Closed-Source Notice
 

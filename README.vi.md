@@ -26,8 +26,6 @@
 </p>
 
 <p align="center">
-  <a href="README.md"><strong>English</strong></a>
-  |
   <a href="https://memorypalace.alphatech.ai.vn/"><strong>Landing Page</strong></a>
   |
   <a href="SUPPORT.md"><strong>Hỗ trợ</strong></a>
@@ -183,6 +181,12 @@ Landing page:
 
 - https://memorypalace.alphatech.ai.vn/
 
+## Bắt Đầu Trong 3 Bước
+
+1. **Gom** tài liệu nguồn: tài liệu, link, video, repository hoặc bản scan.
+2. **Biên dịch** chúng thành kho tri thức Markdown local có cấu trúc.
+3. **Tạo** báo cáo, slide, chart, canvas hoặc câu trả lời từ nền tri thức đó.
+
 ## Bắt Đầu Từ Đây
 
 - `🌐` Landing page: https://memorypalace.alphatech.ai.vn/
@@ -195,6 +199,19 @@ Landing page:
 - Email: `alphatech.digitolead@gmail.com`
 - Zalo: `https://zalo.me/0908695494`
 - Telegram: `https://t.me/84908695494`
+
+## Bắt Đầu Dùng Thử
+
+<p align="center">
+  <strong>Sẵn sàng biến tài liệu rời rạc thành một cỗ máy tri thức có thể dùng lại?</strong><br>
+  Hãy bắt đầu với bản dùng thử đầy đủ tính năng trong 15 ngày, hoặc liên hệ AlphaTech trực tiếp để được hỗ trợ và mua bản quyền.
+</p>
+
+<p align="center">
+  <a href="https://memorypalace.alphatech.ai.vn/"><strong>Mở Landing Page</strong></a>
+  |
+  <a href="SUPPORT.md"><strong>Liên hệ hỗ trợ</strong></a>
+</p>
 
 ## Lưu Ý Closed-Source
 
